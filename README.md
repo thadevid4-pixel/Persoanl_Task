@@ -11,10 +11,10 @@ The application provides an intuitive dashboard, task management tools, user man
 ## 📸 Screenshots
 
 ### Dashboard
-![Task Planner Dashboard](Screenshots/dashboard.png)
+![Task Planner Dashboard](Task Planner Dashboard.png)
 
 ### Summary Report
-![Summary Report](Screenshots/summary-report.png)
+![Summary Report](Summary Report.png)
 
 ---
 
